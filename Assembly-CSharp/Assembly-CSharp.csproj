@@ -13,7 +13,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <Files Include="$(SolutionDir)Vanilla/*" />
+        <Files Include="$(SolutionDir)Silksong/*" />
 
         <BuildDir Include="$(TargetDir)" />
         
@@ -50,7 +50,7 @@
     <Target Name="SetupExamples" AfterTargets="PostBuildEvent" Condition="'$(SetupExamples)' == 'true'">
         <RemoveDir Directories="$(SolutionDir)/Examples/HollowKnightManaged/" />
         <MakeDir Directories="$(SolutionDir)/Examples/HollowKnightManaged/" />
-        <!-- Copy the vanilla files. -->
+        <!-- Copy the Silksong files. -->
         <Copy SourceFiles="@(Files)" DestinationFolder="$(SolutionDir)/Examples/HollowKnightManaged/" />
         <!-- Copy the API and the documentation -->
         <Copy SourceFiles="$(TargetDir)MONOMODDED_Assembly-CSharp.dll" DestinationFiles="$(SolutionDir)/Examples/HollowKnightManaged/Assembly-CSharp.dll" />
@@ -113,60 +113,60 @@
 
     <ItemGroup>
         <Reference Include="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-            <HintPath>../Vanilla/Assembly-CSharp.dll</HintPath>
+            <HintPath>../Silksong/Assembly-CSharp.dll</HintPath>
             <SpecificVersion>False</SpecificVersion>
         </Reference>
         <Reference Include="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
           <HintPath>..\override\mscorlib.dll</HintPath>
         </Reference>
         <Reference Include="netstandard, Version=2.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51">
-          <HintPath>../Vanilla/netstandard.dll</HintPath>
+          <HintPath>../Silksong/netstandard.dll</HintPath>
         </Reference>
         <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=null">
           <HintPath>../JsonNet/Newtonsoft.Json.dll</HintPath>
         </Reference>
         <Reference Include="PlayMaker, Version=1.6.0.0, Culture=neutral, processorArchitecture=MSIL">
-            <HintPath>../Vanilla/PlayMaker.dll</HintPath>
+            <HintPath>../Silksong/PlayMaker.dll</HintPath>
             <SpecificVersion>False</SpecificVersion>
         </Reference>
         <Reference Include="UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.AnimationModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.AnimationModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.AudioModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.AudioModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.CoreModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.CoreModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.ImageConversionModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.ImageConversionModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.ImageConversionModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.IMGUIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.IMGUIModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.IMGUIModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.InputLegacyModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <HintPath>../Vanilla/UnityEngine.InputLegacyModule.dll</HintPath>
+          <HintPath>../Silksong/UnityEngine.InputLegacyModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.JSONSerializeModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.JSONSerializeModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.JSONSerializeModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.ParticleSystemModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.ParticleSystemModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.Physics2DModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.Physics2DModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.Physics2DModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.TextRenderingModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.TextRenderingModule.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.UI.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.UI.dll</HintPath>
         </Reference>
         <Reference Include="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-            <HintPath>../Vanilla/UnityEngine.UIModule.dll</HintPath>
+            <HintPath>../Silksong/UnityEngine.UIModule.dll</HintPath>
         </Reference>
     </ItemGroup>
 </Project>
